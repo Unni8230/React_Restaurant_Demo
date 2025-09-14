@@ -62,7 +62,6 @@ class App extends Component {
   }
 
   render() {
-    const {categories} = this.state
     const {cart, activeCategory, allProducts} = this.state
     console.log(cart)
     return (

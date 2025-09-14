@@ -4,9 +4,6 @@ import RestaurantContext from '../../context/RestaurantContext'
 import './index.css'
 
 class Home extends Component {
-  state = {
-    count: 0,
-  }
   render() {
     return (
       <RestaurantContext.Consumer>
